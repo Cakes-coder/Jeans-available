@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Urban Denim Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1>URBAN DENIM</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Dirty. Bold. Real Denim.</h2>
+    <p>Street-style jeans made for confidence and comfort.</p>
+    <button onclick="scrollDown()">Explore Collection</button>
+  </section>
+
+  <section id="collection">
+    <h2>Featured Styles</h2>
+
+    <div class="grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1602293589930-45aad59ba3ab" alt="Dirty Blue Jeans">
+        <h3>Dirty Blue Jeans</h3>
+        <p>$15</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246" alt="Black Jeans">
+        <h3>Black Slim Jeans</h3>
+        <p>$18</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1520975922284-9c0f6d3d6d3f" alt="Jean Jacket">
+        <h3>Jean Jacket</h3>
+        <p>$20</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Urban Denim Store</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

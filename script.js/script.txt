@@ -1,0 +1,7 @@
+function scrollDown() {
+  document.getElementById("collection").scrollIntoView({ behavior: "smooth" });
+}
+
+function buyNow(item) {
+  alert("You selected: " + item + " — Checkout coming soon!");
+}
